@@ -19,7 +19,14 @@
 
 </div>
 
-> **Telegram Community:** Join discussions, beta testing, and presets sharing in our official Telegram chat — [**@allEQoff**](https://t.me/allEQoff).
+> [!NOTE]
+> **allEQ development is on hold**
+>
+> I’m taking a break from audio development to focus on other projects. For now, I won’t be adding features or fixing bugs specific to individual Android builds.
+>
+> allEQ still works on most devices, and the source code remains open. If you’ve found a way to make allEQ work better on your device, I’d welcome a [pull request](https://github.com/omixin/allEQ/pulls).
+
+Join the [**@allEQoff**](https://t.me/allEQoff) Telegram chat to discuss allEQ and share presets.
 
 ---
 
